@@ -10,3 +10,9 @@ When you enter the page, it'll look like this
 <img width="1862" height="966" alt="imagen_2025-08-02_125239162" src="https://github.com/user-attachments/assets/daed0210-ad63-4a61-810d-a10ebff10d0d" />
 
 you have a search bar and a catalog of movies to search for
+
+
+
+And it has an About page
+
+<img width="1867" height="975" alt="image" src="https://github.com/user-attachments/assets/581e54cd-3f7a-4606-b52a-5d4a6494c92d" />
