@@ -1,4 +1,4 @@
-# Welcome to the Taller01P1_20252 wiki!
+# Welcome to the Taller01 wiki!
 
 This project was made by Jerónimo Restrepo Giraldo
 
